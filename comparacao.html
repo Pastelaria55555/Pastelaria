@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Comparação de três frameworks CSS através de cartões de produtos da Pastelaria Crumbly.">
+  <title>Comparação de Frameworks | Pastelaria Crumbly</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/comparacao.css">
+
+  <!-- Bootstrap 5.3.9 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Foundation 6.9.0 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/foundation-sites@6.9.0/dist/css/foundation.min.css">
+
+  <!-- W3.CSS 4.15 -->
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-content">
+    <a class="brand" href="index.html" aria-label="Pastelaria Crumbly — página inicial">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="images/cookie.svg" alt="">
+      </span>
+      <span>Pastelaria <strong>Crumbly</strong></span>
+    </a>
+
+    <nav aria-label="Navegação principal">
+      <ul class="nav-list">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="sobre.html">Sobre nós</a></li>
+        <li><a href="contactos.html">Contactos</a></li>
+        <li><a href="acessibilidade.html">Acessibilidade</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-intro container">
+    <p class="eyebrow">Desenvolvimento Web</p>
+    <h1>Comparação de Frameworks CSS</h1>
+    <p>
+      Nesta página apresentamos o mesmo componente visual
+      desenvolvido com três frameworks CSS diferentes:
+      Bootstrap, Foundation e W3.CSS.
+    </p>
+  </section>
+
+  <section class="container comparison-section">
+
+    <h2>1. Bootstrap</h2>
+    <p>Cartão de produto desenvolvido com Bootstrap 5.3.9.</p>
+
+    <div class="comparison-demo">
+      <div class="row justify-content-center">
+        <div class="col-md-6 col-lg-4">
+          <div class="card comparison-card">
+            <img src="images/croissant.svg"
+                 class="card-img-top"
+                 alt="Croissant dourado da Pastelaria Crumbly">
+            <div class="card-body">
+              <h3 class="card-title">Croissant</h3>
+              <p class="card-text">
+                Croissant de massa folhada,
+                preparado diariamente.
+              </p>
+              <p class="product-price">1,20 €</p>
+              <a href="menu.html" class="btn btn-primary">
+                Ver menu
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h2>2. Foundation</h2>
+    <p>O mesmo cartão desenvolvido com Foundation 6.9.0.</p>
+
+    <div class="comparison-demo">
+      <div class="grid-x grid-padding-x align-center">
+        <div class="cell medium-6 large-4">
+          <div class="card foundation-card">
+            <img src="images/croissant.svg"
+                 alt="Croissant dourado da Pastelaria Crumbly">
+            <div class="card-section">
+              <h3>Croissant</h3>
+              <p>
+                Croissant de massa folhada,
+                preparado diariamente.
+              </p>
+              <p class="product-price">1,20 €</p>
+              <a href="menu.html" class="button">
+                Ver menu
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h2>3. W3.CSS</h2>
+    <p>O mesmo cartão desenvolvido com W3.CSS 4.15.</p>
+
+    <div class="comparison-demo">
+      <div class="w3-row-padding">
+        <div class="w3-col m6 l4 w3-display-container w3-center w3-margin-bottom">
+          <div class="w3-card-4 w3-white w3-left-align">
+            <img src="images/croissant.svg"
+                 alt="Croissant dourado da Pastelaria Crumbly"
+                 class="w3-image">
+            <div class="w3-container">
+              <h3>Croissant</h3>
+              <p>
+                Croissant de massa folhada,
+                preparado diariamente.
+              </p>
+              <p class="product-price">1,20 €</p>
+              <a href="menu.html" class="w3-button w3-round w3-block comparison-button">
+                Ver menu
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="warm-section">
+    <div class="container comparison-section">
+
+      <h2>4. Tabela comparativa</h2>
+
+      <p>
+        A comparação considera cinco critérios. Os valores de
+        tamanho e código devem ser medidos utilizando os mesmos
+        procedimentos para as três frameworks.
+      </p>
+
+      <div class="table-wrapper">
+        <table>
+          <caption>Comparação das três frameworks CSS</caption>
+          <thead>
+            <tr>
+              <th scope="col">Critério</th>
+              <th scope="col">Bootstrap</th>
+              <th scope="col">Foundation</th>
+              <th scope="col">W3.CSS</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Tamanho CSS transferido (KB)</th>
+              <td>23,5 KB</td>
+              <td>15,0 KB</td>
+              <td>5,8 KB</td>
+            </tr>
+            <tr>
+              <th scope="row">Linhas de HTML utilizadas</th>
+              <td>18</td>
+              <td>18</td>
+              <td>19</td>
+            </tr>
+            <tr>
+              <th scope="row">Documentação</th>
+              <td>Extensa</td>
+              <td>Disponível</td>
+              <td>Simples</td>
+            </tr>
+            <tr>
+              <th scope="row">Personalização</th>
+              <td>Elevada</td>
+              <td>Elevada</td>
+              <td>Simples</td>
+            </tr>
+            <tr>
+              <th scope="row">Acessibilidade</th>
+              <td>Requer implementação e testes</td>
+              <td>Requer implementação e testes</td>
+              <td>Requer implementação e testes</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>5. Método de comparação</h2>
+
+      <p>
+        Para comparar as frameworks, foi utilizado o mesmo cartão
+        de produto, com a mesma imagem, título, descrição e preço.
+        O tamanho dos ficheiros CSS foi consultado através do
+        separador Network das ferramentas de programador do
+        navegador, observando a coluna Size. As linhas de HTML
+        foram contadas em cada implementação, excluindo comentários
+        e espaços em branco. A documentação, personalização e
+        acessibilidade foram avaliadas de forma qualitativa,
+        considerando a documentação disponível e as características
+        de cada framework. A acessibilidade do componente deve ser
+        confirmada através de testes.
+      </p>
+
+      <h2>6. Conclusão</h2>
+
+      <p>
+        Após a comparação das três frameworks CSS, foi escolhido o Bootstrap para o desenvolvimento do website da Pastelaria Crumbly.
+Apesar de apresentar um tamanho de ficheiro CSS superior ao Foundation e ao W3.CSS, o Bootstrap oferece várias vantagens para este projeto. Destaca-se pelo seu sistema de grelha responsivo, pelos componentes pré-construídos e pela documentação extensa, que facilita a aprendizagem e a implementação.
+O Bootstrap permite criar páginas com uma estrutura consistente e adaptável a diferentes tamanhos de ecrã, reduzindo a necessidade de desenvolver todos os elementos de raiz.
+Assim, consideramos que o Bootstrap é a opção mais adequada para a Pastelaria Crumbly, porque oferece um bom equilíbrio entre funcionalidades, facilidade de utilização, personalização e manutenção do website.
+      </p>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-content">
+    <p>
+      <strong>Pastelaria Crumbly</strong><br>
+      Rua de Fernandes Tomás, 350 · Porto
+    </p>
+
+    <nav aria-label="Navegação do rodapé">
+      <a href="contactos.html">Contactos</a> ·
+      <a href="acessibilidade.html">Acessibilidade</a>
+    </nav>
+
+    <p>© 2026 Pastelaria Crumbly</p>
+  </div>
+</footer>
+
+</body>
+</html>

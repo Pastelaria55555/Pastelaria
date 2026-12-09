@@ -1,0 +1,133 @@
+/* Estilos exclusivos da página de comparação */
+
+.comparison-section {
+  padding-bottom: 48px;
+}
+
+.comparison-section h2 {
+  margin-top: 35px;
+}
+
+.comparison-demo {
+  margin: 24px 0 48px;
+  padding: 24px;
+  background: #fff8eb;
+  border: 1px solid #ead8c0;
+  border-radius: 12px;
+}
+
+/* Cartão Bootstrap */
+.comparison-card {
+  overflow: hidden;
+  border: 1px solid #ead8c0 !important;
+  border-radius: 12px !important;
+  background: #fffdf8 !important;
+}
+
+.comparison-card img {
+  height: 190px;
+  object-fit: cover;
+}
+
+.comparison-card .card-title {
+  color: #4a2b20;
+  font-family: Georgia, serif;
+}
+
+.comparison-card .card-text {
+  color: #795342;
+}
+
+.comparison-card .btn-primary {
+  background: #9e3f18;
+  border-color: #9e3f18;
+}
+
+/* Cartão Foundation */
+.foundation-card {
+  margin-bottom: 0;
+  border: 1px solid #ead8c0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fffdf8;
+}
+
+.foundation-card > img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.foundation-card .card-section {
+  padding: 16px;
+}
+
+.foundation-card h3 {
+  color: #4a2b20;
+  font-family: Georgia, serif;
+}
+
+.foundation-card p {
+  color: #795342;
+}
+
+.foundation-card .button {
+  background: #9e3f18;
+  border-radius: 6px;
+  color: white;
+}
+
+/* Cartão W3.CSS */
+.comparison-demo .w3-card-4 {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.comparison-demo .w3-card-4 img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.comparison-demo .w3-card-4 h3 {
+  color: #4a2b20;
+  font-family: Georgia, serif;
+}
+
+.comparison-demo .w3-card-4 p {
+  color: #795342;
+}
+
+.comparison-button {
+  margin-bottom: 16px;
+  background: #9e3f18;
+  color: white;
+}
+
+.comparison-button:hover {
+  background: #4a2b20 !important;
+  color: white !important;
+}
+
+/* Preço comum aos três cartões */
+.product-price {
+  color: #9e3f18 !important;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Tabela */
+.comparison-section table {
+  font-size: .95rem;
+}
+
+.comparison-section th,
+.comparison-section td {
+  vertical-align: middle;
+}
+
+@media (max-width: 700px) {
+  .comparison-demo {
+    padding: 12px;
+  }
+}
