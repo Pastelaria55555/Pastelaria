@@ -54,7 +54,7 @@ que apresente os produtos e a identidade da Pastelaria Crumbly.
 - [`comparacao.html`](comparacao.html) apresenta o mesmo cartão em Bootstrap, Foundation e W3.CSS, com amostras isoladas e uma tabela de critérios, medições e método.
 - A decisão de manter Bootstrap 5.3.9 no sítio está fundamentada em [`docs/decisao-framework/decisao.md`](docs/decisao-framework/decisao.md).
 - O artigo da experiência com IA e as cinco imagens estão em [`docs/artigo-E7/artigo.md`](docs/artigo-E7/artigo.md); o artigo declara o apoio de IA. O registo em [`docs/artigo-E7/registo-IA.md`](docs/artigo-E7/registo-IA.md) contém sínteses dos pedidos (os prompts literais não estão arquivados) e a grelha qualitativa.
-- O estado dos requisitos está em [`docs/checklist-E7.md`](docs/checklist-E7.md). Os dois problemas WAVE descritos no relatório E6 foram corrigidos. A E7 foi registada num commit local e na tag `E7`; não foi feito push.
+- O estado dos requisitos está em [`docs/checklist-E7.md`](docs/checklist-E7.md). Os dois problemas WAVE descritos no relatório E6 foram corrigidos. A E7 está registada na branch `main` e identificada pela tag `E7`.
 
 ## Tecnologias
 - HTML5

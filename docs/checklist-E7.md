@@ -20,4 +20,4 @@
 
 ## Git
 
-A entrega E7 foi registada num commit local e a tag `E7` aponta para esse commit. Não foi feito push; a tag e o commit ainda não estão no remoto.
+A entrega E7 foi registada no commit `733b758`, identificado pela tag `E7`. A branch `main` integra também os commits remotos do grupo; a tag `E7` aponta para o commit específico da entrega E7.

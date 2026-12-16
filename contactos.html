@@ -7,16 +7,24 @@
     <title>Contactos e formulário | Pastelaria Crumbly</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/bootstrap-custom.css">
+    <script src="js/script.js" defer></script>
   </head>
+
   <body>
     <header class="site-header">
       <div class="container header-content">
-        <a class="brand" href="index.html" aria-label="Pastelaria Crumbly — página inicial"><span class="brand-mark" aria-hidden="true">
-        <img src="images/cookie.svg" alt="">
-        </span><span>Pastelaria <strong>Crumbly</strong></span></a>
+        <a class="brand" href="index.html" aria-label="Pastelaria Crumbly — página inicial">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="images/cookie.svg" alt="">
+          </span>
+          <span>Pastelaria <strong>Crumbly</strong></span>
+        </a>
+
         <nav aria-label="Navegação principal">
           <ul class="nav-list">
+            <li>
+              <a href="index.html">Início</a>
+            </li>
             <li>
               <a href="menu.html">Menu</a>
             </li>
@@ -36,26 +44,50 @@
         </nav>
       </div>
     </header>
+
     <main>
       <section class="page-intro container">
-        <p class="eyebrow">
-          Estamos por perto
-        </p>
-        <h1>
-          Fale connosco
-        </h1>
+        <p class="eyebrow">Estamos por perto</p>
+        <h1>Fale connosco</h1>
         <p>
-          Use este formulário para colocar uma questão ou indicar os produtos que lhe interessam. Os campos assinalados com * são obrigatórios.
+          Use este formulário para colocar uma questão ou indicar os produtos que lhe interessam.
+          Os campos assinalados com * são obrigatórios.
         </p>
       </section>
+
       <section class="container form-section" aria-labelledby="formulario-titulo">
-        <h2 id="formulario-titulo">
-          Formulário de contacto
-        </h2>
+        <h2 id="formulario-titulo">Formulário de contacto</h2>
+
         <p>
-          Este formulário é uma demonstração académica. Não há serviço que processe ou guarde mensagens; como usa o método GET, os campos preenchidos aparecem no endereço da página depois da submissão. Use apenas dados fictícios.
+          Este formulário é uma demonstração académica, não está ligado a um serviço de envio ou armazenamento e não guarda mensagens. O JavaScript valida os campos e apresenta um resultado apenas nesta página. Não introduza dados pessoais reais.
         </p>
-        <form action="contactos.html" method="get">
+
+        <noscript>
+          <p>O JavaScript está desativado. A submissão poderá colocar os valores no endereço da página; utilize apenas dados fictícios.</p>
+        </noscript>
+
+        <!-- Funcionalidade 2: mostrar e esconder informação -->
+        <button class="button" type="button" id="toggle-info"
+          aria-expanded="false" aria-controls="info-formulario">
+          Mostrar informação adicional
+        </button>
+
+        <p id="info-formulario" hidden>
+          A Pastelaria Crumbly está disponível para esclarecer dúvidas sobre os seus produtos e encomendas.
+        </p>
+
+        <!-- Funcionalidade 3: alternar alto contraste -->
+        <p>
+          Também pode alterar o contraste da página:
+        </p>
+
+        <button class="button" type="button" id="toggle-contraste"
+          aria-pressed="false">
+          Ativar alto contraste
+        </button>
+
+        <!-- Funcionalidade 1: validação do formulário -->
+        <form id="form-contacto" action="#" method="get" novalidate>
           <div class="form-grid">
             <div class="form-field">
               <label for="nome">
@@ -63,98 +95,115 @@
               </label>
               <input id="nome" name="nome" type="text" autocomplete="name" required>
             </div>
+
             <div class="form-field">
               <label for="email">
                 Email <span aria-hidden="true">*</span>
               </label>
               <input id="email" name="email" type="email" autocomplete="email" required>
             </div>
+
             <div class="form-field">
               <label for="telefone">
                 Telefone <span aria-hidden="true">*</span>
               </label>
-              <input id="telefone" name="telefone" type="tel" autocomplete="tel" pattern="(?:\+351\s?)?(?:2\d{2}|9\d{2})\s?\d{3}\s?\d{3}" aria-describedby="telefone-ajuda" required>
-              <small id="telefone-ajuda">Formato aceite: número português de 9 algarismos, com indicativo +351 opcional; pode separar os grupos com espaços.</small>
+              <input
+                id="telefone"
+                name="telefone"
+                type="tel"
+                autocomplete="tel"
+                pattern="(?:\+351\s?)?(?:2\d{2}|9\d{2})\s?\d{3}\s?\d{3}"
+                aria-describedby="telefone-ajuda"
+                required
+              >
+              <small id="telefone-ajuda">
+                Formato aceite: número português de 9 algarismos, com indicativo +351 opcional;
+                pode separar os grupos com espaços.
+              </small>
             </div>
+
             <div class="form-field">
-              <label for="data-pretendida">
-                Data pretendida
-              </label>
+              <label for="data-pretendida">Data pretendida</label>
               <input id="data-pretendida" name="data-pretendida" type="date">
             </div>
+
             <div class="form-field form-field-wide">
               <label for="assunto">
                 Assunto <span aria-hidden="true">*</span>
               </label>
               <select id="assunto" name="assunto" required>
-                <option value="">
-                  Selecione um assunto
-                </option>
-                <option value="produtos">
-                  Informação sobre produtos
-                </option>
-                <option value="encomenda">
-                  Encomenda ou evento
-                </option>
-                <option value="outro">
-                  Outro assunto
-                </option>
+                <option value="">Selecione um assunto</option>
+                <option value="produtos">Informação sobre produtos</option>
+                <option value="encomenda">Encomenda ou evento</option>
+                <option value="outro">Outro assunto</option>
               </select>
             </div>
           </div>
+
           <fieldset>
             <legend>
               Como prefere ser contactado? <span aria-hidden="true">*</span>
             </legend>
+
             <div class="choice-list">
               <label>
                 <input type="radio" name="preferencia" value="email" required>
                 Email
               </label>
+
               <label>
                 <input type="radio" name="preferencia" value="telefone">
                 Telefone
               </label>
             </div>
           </fieldset>
+
           <fieldset>
-            <legend>
-              Produtos do seu interesse
-            </legend>
+            <legend>Produtos do seu interesse</legend>
+
             <div class="choice-list">
               <label>
                 <input type="checkbox" name="produtos" value="pao">
                 Pão
               </label>
+
               <label>
                 <input type="checkbox" name="produtos" value="pastelaria">
                 Pastelaria
               </label>
+
               <label>
                 <input type="checkbox" name="produtos" value="bolos">
                 Bolos
               </label>
+
               <label>
                 <input type="checkbox" name="produtos" value="bebidas">
                 Bebidas
               </label>
             </div>
           </fieldset>
+
           <div class="form-field">
             <label for="mensagem">
               Mensagem <span aria-hidden="true">*</span>
             </label>
             <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
           </div>
+
           <p class="form-note">
-            A validação é feita pelo navegador. Ao submeter, os valores GET ficam visíveis no URL; o projeto não inclui um serviço para receber ou processar mensagens.
+            Com JavaScript ativo, a validação é feita nesta página e os dados não são enviados nem guardados. Sem JavaScript, o formulário usa GET e os valores podem aparecer no endereço; o projeto não inclui um serviço para receber mensagens.
           </p>
+
           <button class="button" type="submit">
             Verificar formulário
           </button>
         </form>
+
+        <p id="form-mensagem" role="status" aria-live="polite"></p>
       </section>
     </main>
+
     <footer class="site-footer">
       <div class="container footer-content">
         <p>
@@ -162,12 +211,13 @@
           <br>
           Rua de Fernandes Tomás, 350 · Porto
         </p>
+
         <nav aria-label="Navegação do rodapé">
-          <a href="contactos.html">Contactos</a> · <a href="acessibilidade.html">Acessibilidade</a>
+          <a href="contactos.html">Contactos</a> ·
+          <a href="acessibilidade.html">Acessibilidade</a>
         </nav>
-        <p>
-          © 2026 Pastelaria Crumbly
-        </p>
+
+        <p>© 2026 Pastelaria Crumbly</p>
       </div>
     </footer>
   </body>

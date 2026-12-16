@@ -705,3 +705,43 @@ summary:focus {
     grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
   }
 }
+
+
+/* Tema de alto contraste */
+body.alto-contraste {
+  background: #000;
+  color: #fff;
+}
+
+body.alto-contraste .site-header,
+body.alto-contraste .site-footer,
+body.alto-contraste .card,
+body.alto-contraste .form-section,
+body.alto-contraste .warm-section {
+  background: #000;
+  color: #fff;
+  border-color: #fff;
+}
+
+body.alto-contraste a {
+  color: #ffeb3b;
+}
+
+body.alto-contraste button {
+  background: #ffeb3b;
+  color: #000;
+  border: 2px solid #fff;
+}
+
+body.alto-contraste input,
+body.alto-contraste select,
+body.alto-contraste textarea {
+  background: #000;
+  color: #fff;
+  border: 2px solid #fff;
+}
+
+body.alto-contraste :focus-visible {
+  outline: 3px solid #ffeb3b;
+  outline-offset: 3px;
+}
