@@ -50,13 +50,13 @@ O público-alvo previsto inclui famílias, estudantes, trabalhadores e pessoas d
 
 | Página | Conteúdo principal | Ação/navegação |
 |---|---|---|
-| `index.html` | Apresentação, destaques e horário resumido | Acesso ao menu e à história |
+| `index.html` | Apresentação e destaques | Acesso ao menu e à história |
 | `menu.html` | Produtos, descrições e preços fictícios | Consulta da oferta |
 | `sobre.html` | História fictícia, valores, localização e horário | Informação sobre a pastelaria |
 | `contactos.html` | Formulário de contacto demonstrativo | Introdução e validação local dos dados |
 | `acessibilidade.html` | Declaração inicial e medidas presentes | Informação sobre acessibilidade e ligação a contactos |
 
-O formulário não tem servidor nem base de dados e não está ligado a um serviço de envio ou armazenamento. O padrão telefónico aceita um indicativo `+351` opcional e números móveis iniciados por 9 ou números fixos iniciados por 2, em grupos de nove algarismos, admitindo espaços entre os grupos.
+O formulário não tem servidor, base de dados nem serviço de receção ou armazenamento. A submissão usa GET, pelo que o navegador coloca os valores dos campos no URL; a página adverte para usar apenas dados fictícios. O padrão telefónico aceita um indicativo `+351` opcional e números móveis iniciados por 9 ou números fixos iniciados por 2, em grupos de nove algarismos, admitindo espaços entre os grupos.
 
 ## Revisão final e limitações
 

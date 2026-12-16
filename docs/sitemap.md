@@ -6,7 +6,8 @@ Pastelaria Crumbly
 ├── menu.html           (Menu)
 ├── sobre.html          (Sobre nós)
 ├── contactos.html      (Contactos e formulário)
-└── acessibilidade.html (Declaração inicial de acessibilidade)
+├── acessibilidade.html (Declaração inicial de acessibilidade)
+└── comparacao.html     (Comparação de frameworks — E7)
 ```
 
-Todas as páginas estão ligadas através da navegação principal. O rodapé inclui ligações para contactos e acessibilidade. A página inicial também liga ao menu, à história e ao horário (`sobre.html#horario`).
+As cinco páginas principais e a página de comparação estão ligadas pela navegação principal. A página inicial liga ao menu e à história; o horário está em `sobre.html` (sem fragmento `#horario`).

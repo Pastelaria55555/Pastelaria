@@ -29,6 +29,9 @@
             <li>
               <a href="acessibilidade.html">Acessibilidade</a>
             </li>
+            <li>
+              <a href="comparacao.html">Frameworks</a>
+            </li>
           </ul>
         </nav>
       </div>
@@ -50,7 +53,7 @@
           Formulário de contacto
         </h2>
         <p>
-          Este formulário é uma demonstração académica e não está ligado a um serviço de envio ou armazenamento. Não introduza dados pessoais reais.
+          Este formulário é uma demonstração académica. Não há serviço que processe ou guarde mensagens; como usa o método GET, os campos preenchidos aparecem no endereço da página depois da submissão. Use apenas dados fictícios.
         </p>
         <form action="contactos.html" method="get">
           <div class="form-grid">
@@ -141,11 +144,10 @@
             <label for="mensagem">
               Mensagem <span aria-hidden="true">*</span>
             </label>
-            <textarea id="mensagem" name="mensagem" rows="6" required>
-            </textarea>
+            <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
           </div>
           <p class="form-note">
-            A validação é feita pelo navegador. O projeto não inclui um serviço para receber ou processar mensagens.
+            A validação é feita pelo navegador. Ao submeter, os valores GET ficam visíveis no URL; o projeto não inclui um serviço para receber ou processar mensagens.
           </p>
           <button class="button" type="submit">
             Verificar formulário

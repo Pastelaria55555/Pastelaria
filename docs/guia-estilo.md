@@ -19,12 +19,12 @@ O site usa uma identidade acolhedora, inspirada numa pastelaria de bairro. Os to
 | Dourado | `#E7A642` | Detalhes decorativos e foco no rodapé |
 | Linha | `#EAD8C0` | Contornos e divisórias |
 
-Os valores correspondem às variáveis definidas em [`../css/style.css`](../css/style.css).
+Os valores correspondem às cores usadas diretamente em [`../css/style.css`](../css/style.css); não são variáveis CSS nessa folha. As variáveis `--bs-*` existem apenas em `css/bootstrap-custom.css` e personalizam o Bootstrap.
 
 ## Tipografia
 
 - **Texto corrido e títulos:** Georgia, com Times New Roman como alternativa serifada e a fonte padrão do sistema como último recurso.
-- **Elementos de interface:** Arial, com uma fonte sans-serif do sistema como alternativa, usada na marca, nos botões, nos pequenos rótulos e nos títulos da tabela.
+- **Elementos de interface:** Arial, com uma fonte sans-serif do sistema como alternativa, usada nos botões, pequenos rótulos e cabeçalhos da tabela. A marca herda Georgia do `body`.
 - **Hierarquia:** títulos principais são grandes e ajustam-se ao ecrã; os títulos de secção usam tamanhos intermédios; o texto corrido mantém espaçamento de linha confortável.
 
 ## Contraste e combinações de texto
@@ -42,6 +42,8 @@ Os rácios abaixo foram calculados a partir dos valores hexadecimais da paleta, 
 | Branco `#FFFFFF` | Laranja escuro `#9E3F18` | 6,61:1 | Cumpre ambos os mínimos |
 | Branco `#FFFFFF` | Castanho `#4A2B20` | 12,67:1 | Cumpre ambos os mínimos |
 | Creme `#FFF8EB` | Castanho `#4A2B20` | 11,99:1 | Cumpre ambos os mínimos |
+| Branco `#FFFFFF` | Laranja escuro `#9E3F18` (texto do SVG do café) | 6,61:1 | Cumpre ambos os mínimos |
+| Castanho `#4A2B20` | Bege `#E8B878` (texto sobre as montras do SVG da fachada) | 6,97:1 | Cumpre ambos os mínimos |
 
 O laranja `#C85B27`, o dourado `#E7A642` e a cor de linha `#EAD8C0` ficam reservados a detalhes, contornos ou decoração sobre fundos claros; não devem ser usados como texto nesses fundos. O dourado também é usado no contorno de foco sobre o rodapé castanho, com rácio de 5,99:1.
 

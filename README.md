@@ -29,7 +29,7 @@ que apresente os produtos e a identidade da Pastelaria Crumbly.
 
 ### E2 — Planeamento e formulários
 - Foram acrescentadas as páginas `contactos.html` e `acessibilidade.html` e criada uma navegação comum nas cinco páginas.
-- O formulário demonstrativo usa controlos HTML e validação nativa do navegador; não envia nem guarda dados.
+- O formulário demonstrativo usa controlos HTML e validação nativa. Não existe serviço de receção ou armazenamento; como a submissão usa GET, os valores são acrescentados ao URL. A página avisa para usar apenas dados fictícios.
 - O planeamento e os testes estão descritos em [`docs/planeamento-E2.md`](docs/planeamento-E2.md) e [`docs/checklist-E2.md`](docs/checklist-E2.md).
 
 ### E3 — CSS base e validação
@@ -49,6 +49,12 @@ que apresente os produtos e a identidade da Pastelaria Crumbly.
 - O Bootstrap CSS 5.3.9 é carregado por CDN; a paleta e os componentes são personalizados em `css/bootstrap-custom.css`, sem alterar os ficheiros do framework.
 - A grelha Bootstrap está integrada nas páginas inicial e menu. Os componentes usados nesta etapa são cartões, botões, alerta, badge e tabelas.
 - A primeira versão do artigo está em [`docs/artigo-E6/artigo-v1.md`](docs/artigo-E6/artigo-v1.md); o relatório em [`docs/relatorio-auditoria-E6.md`](docs/relatorio-auditoria-E6.md) regista os resultados Lighthouse e WAVE após as correções nas três páginas auditadas. As capturas Lighthouse são em modo Mobile e o WAVE reporta zero alertas.
+
+### E7 — Comparação de frameworks e conteúdos
+- [`comparacao.html`](comparacao.html) apresenta o mesmo cartão em Bootstrap, Foundation e W3.CSS, com amostras isoladas e uma tabela de critérios, medições e método.
+- A decisão de manter Bootstrap 5.3.9 no sítio está fundamentada em [`docs/decisao-framework/decisao.md`](docs/decisao-framework/decisao.md).
+- O artigo da experiência com IA e as cinco imagens estão em [`docs/artigo-E7/artigo.md`](docs/artigo-E7/artigo.md); o artigo declara o apoio de IA. O registo em [`docs/artigo-E7/registo-IA.md`](docs/artigo-E7/registo-IA.md) contém sínteses dos pedidos (os prompts literais não estão arquivados) e a grelha qualitativa.
+- O estado dos requisitos está em [`docs/checklist-E7.md`](docs/checklist-E7.md). Os dois problemas WAVE descritos no relatório E6 foram corrigidos. A E7 foi registada num commit local e na tag `E7`; não foi feito push.
 
 ## Tecnologias
 - HTML5

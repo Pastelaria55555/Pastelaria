@@ -14,7 +14,7 @@ As ligações e controlos devem ser alcançáveis sem rato. O foco deve permanec
 
 ## Resultado registado
 
-O CSS aplica `:focus-visible` a elementos interativos, com contorno de 3 px e afastamento de 3 px. A navegação usa ligações HTML normais e o formulário usa controlos HTML nativos, pelo que o percurso pode ser feito com `Tab`, `Shift+Tab`, `Enter` e as teclas próprias de cada controlo.
+O CSS aplica `:focus` aos elementos interativos indicados, com contorno de 3 px e afastamento de 3 px. Isto torna o foco visível também quando é recebido por outros meios, não apenas por teclado. A navegação usa ligações HTML normais e o formulário usa controlos HTML nativos, pelo que o percurso pode ser feito com `Tab`, `Shift+Tab`, `Enter` e as teclas próprias de cada controlo.
 
 Data do registo: 08-11-2026.
 

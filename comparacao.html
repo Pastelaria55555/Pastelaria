@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Comparação do mesmo cartão de produto em Bootstrap, Foundation e W3.CSS.">
+    <title>Comparação de frameworks | Pastelaria Crumbly</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap-custom.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="brand" href="index.html" aria-label="Pastelaria Crumbly — página inicial"><span class="brand-mark" aria-hidden="true"><img src="images/cookie.svg" alt=""></span><span>Pastelaria <strong>Crumbly</strong></span></a>
+        <nav aria-label="Navegação principal">
+          <ul class="nav-list">
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="sobre.html">Sobre nós</a></li>
+            <li><a href="contactos.html">Contactos</a></li>
+            <li><a href="acessibilidade.html">Acessibilidade</a></li>
+            <li><a class="active" href="comparacao.html" aria-current="page">Frameworks</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-intro container">
+        <p class="eyebrow">E7 · Comparação prática</p>
+        <h1>O mesmo cartão, três frameworks</h1>
+        <p>As três demonstrações usam o mesmo produto, texto, imagem e largura máxima. Cada amostra carrega uma única framework CSS, além da folha comum de apresentação neutra.</p>
+      </section>
+      <section class="container menu-section" aria-labelledby="demonstracoes-titulo">
+        <h2 id="demonstracoes-titulo">Demonstrações</h2>
+        <p>A decisão sobre a framework mantida no site está registada em <a href="docs/decisao-framework/decisao.md">docs/decisao-framework/decisao.md</a>.</p>
+        <div class="row g-4">
+          <div class="col-12 col-lg-4">
+            <h3>Bootstrap 5.3.9</h3>
+            <iframe class="framework-preview" src="docs/decisao-framework/amostras/bootstrap.html" title="Cartão de produto feito com Bootstrap" loading="lazy"></iframe>
+          </div>
+          <div class="col-12 col-lg-4">
+            <h3>Foundation 6.9.0</h3>
+            <iframe class="framework-preview" src="docs/decisao-framework/amostras/foundation.html" title="Cartão de produto feito com Foundation" loading="lazy"></iframe>
+          </div>
+          <div class="col-12 col-lg-4">
+            <h3>W3.CSS 6.08</h3>
+            <iframe class="framework-preview" src="docs/decisao-framework/amostras/w3css.html" title="Cartão de produto feito com W3.CSS" loading="lazy"></iframe>
+          </div>
+        </div>
+      </section>
+      <section class="warm-section" aria-labelledby="criterios-titulo">
+        <div class="container">
+          <h2 id="criterios-titulo">Critérios e medições</h2>
+          <p>Os tamanhos de transferência são dos ficheiros CSS completos e minificados servidos pelos CDNs com gzip, medidos em 16-12-2026. Os restantes critérios comparam os blocos de cartão destas amostras e a documentação oficial.</p>
+          <div class="table-wrapper">
+            <table class="table table-striped align-middle">
+              <caption>Comparação do cartão de produto e dos recursos dos frameworks</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Critério</th>
+                  <th scope="col">Bootstrap 5.3.9</th>
+                  <th scope="col">Foundation 6.9.0</th>
+                  <th scope="col">W3.CSS 6.08</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">CSS transferido (gzip)</th>
+                  <td>30 846 bytes (30,85 kB)</td>
+                  <td>17 637 bytes (17,64 kB)</td>
+                  <td>5 845 bytes (5,85 kB)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Linhas HTML do cartão</th>
+                  <td>9</td>
+                  <td>9</td>
+                  <td>9</td>
+                </tr>
+                <tr>
+                  <th scope="row">Ocorrências de classes do framework no cartão</th>
+                  <td>8</td>
+                  <td>3</td>
+                  <td>5</td>
+                </tr>
+                <tr>
+                  <th scope="row">Documentação oficial do cartão</th>
+                  <td><a href="https://getbootstrap.com/docs/5.3/components/card/">Guia de cartões</a></td>
+                  <td><a href="https://get.foundation/sites/docs/card.html">Guia de cartões</a></td>
+                  <td><a href="https://www.w3schools.com/w3css/w3css_cards.asp">Guia de cartões</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Personalização documentada</th>
+                  <td>Variáveis CSS e Sass</td>
+                  <td>Variáveis Sass e ficheiro de settings</td>
+                  <td>Variáveis CSS e classes utilitárias</td>
+                </tr>
+                <tr>
+                  <th scope="row">Semântica e texto alternativo</th>
+                  <td>Article, H1 e alt presentes no HTML</td>
+                  <td>Article, H1 e alt presentes no HTML</td>
+                  <td>Article, H1 e alt presentes no HTML</td>
+                </tr>
+                <tr>
+                  <th scope="row">Ligação alcançada com Tab</th>
+                  <td>Sim; link HTML nativo</td>
+                  <td>Sim; link HTML nativo</td>
+                  <td>Sim; link HTML nativo</td>
+                </tr>
+                <tr>
+                  <th scope="row">Foco visível após Tab</th>
+                  <td>Sem outline; sombra de foco azul de 4 px</td>
+                  <td>Outline automático de 1 px, laranja</td>
+                  <td>Outline sólido de 3 px, azul</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Como foram feitas as medições</h3>
+          <ul>
+            <li><strong>Transferência:</strong> pedido HTTP aos CSS completos minificados destas URLs: <a href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">Bootstrap 5.3.9</a>, <a href="https://cdn.jsdelivr.net/npm/foundation-sites@6.9.0/dist/css/foundation.min.css">Foundation 6.9.0</a> e <a href="https://www.w3schools.com/w3css/6/w3.css">W3.CSS 6.08</a>. Pediu-se <code>Accept-Encoding: gzip, br</code> e registou-se <code>Content-Length</code> quando a resposta indicou <code>Content-Encoding: gzip</code>. No W3.CSS, o CDN recusou HEAD e foi usado GET com o corpo descartado. A medição de 16-12-2026 não inclui HTML, imagem, CSS comum ou cache e pode variar com o CDN.</li>
+            <li><strong>Linhas HTML:</strong> contagem das linhas entre a abertura e fecho do elemento <code>article</code> em cada amostra. A mesma imagem, texto, título, preço e ligação foram usados.</li>
+            <li><strong>Classes:</strong> contagem das ocorrências (tokens) de classes específicas do framework no elemento e descendentes do cartão; uma classe repetida conta novamente. Não se contam classes de layout exterior à amostra.</li>
+            <li><strong>Documentação e personalização:</strong> conferência das páginas oficiais indicadas e das opções de personalização nelas descritas; são critérios qualitativos, não um teste de desempenho.</li>
+            <li><strong>Acessibilidade:</strong> cada amostra foi percorrida com <code>Tab</code> no Chrome 150.0.7871.250; verificaram-se elemento focado, <code>:focus-visible</code> e estilos computados. A semântica, o alt e o link nativo são iguais nas três amostras e vêm do HTML; a avaliação de foco descreve apenas estas versões e não é uma certificação WCAG.</li>
+          </ul>
+          <p>As amostras estão isoladas em iframes para que as regras específicas das frameworks não se misturem. Todas carregam também a mesma folha de apresentação neutra. Bootstrap e Foundation usam ambos a classe <code>.card</code>; carregá-los juntos no mesmo documento poderia alterar o aspeto e falsear a comparação. No teste de foco, o link Bootstrap recebeu sombra azul de 4 px, Foundation apresentou contorno automático laranja de 1 px e W3.CSS contorno azul sólido de 3 px. No site final, a folha própria define o contorno dos elementos focados.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p><strong>Pastelaria Crumbly</strong><br>Rua de Fernandes Tomás, 350 · Porto</p>
+        <p>© 2026 Pastelaria Crumbly</p>
+      </div>
+    </footer>
+  </body>
+</html>

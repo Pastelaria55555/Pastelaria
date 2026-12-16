@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  padding: 16px;
+  background: #fffdf8;
+  color: #4a2b20;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+article {
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+.produto-titulo {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.produto-imagem {
+  display: block;
+  width: 100%;
+  height: auto;
+}

@@ -41,7 +41,7 @@ O menu usa tabelas com `caption`, cabeçalhos de coluna e cabeçalhos de linha. 
 
 ## 6. Navegação por teclado
 
-As ligações e os controlos nativos podem ser alcançados com a tecla `Tab`. A regra `:focus-visible` acrescenta um contorno castanho visível, com espaço em redor, para indicar o elemento ativo. A ordem segue a ordem do HTML, começando no cabeçalho e terminando no rodapé.
+As ligações e os controlos nativos podem ser alcançados com a tecla `Tab`. As regras `:focus` do CSS acrescentam um contorno castanho visível, com espaço em redor, ao elemento ativo. O contorno aplica-se a qualquer foco, não apenas ao foco de teclado. A ordem segue a ordem do HTML, começando no cabeçalho e terminando no rodapé.
 
 ## 7. Conclusão
 

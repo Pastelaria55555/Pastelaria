@@ -278,6 +278,14 @@ h3 {
   overflow-x: visible;
 }
 
+.framework-preview {
+  display: block;
+  width: 100%;
+  height: 500px;
+  border: 1px solid #ead8c0;
+  background: #fffdf8;
+}
+
 table {
   width: 100%;
   max-width: 100%;
