@@ -447,14 +447,25 @@ address {
   color: #795342;
 }
 
+.contrast-note {
+  margin: 8px 0 4px;
+}
+
+.contrast-toggle {
+  display: block;
+  margin-bottom: 16px;
+}
+
 .form-grid {
   display: grid;
   grid-template-columns: 1fr;
+  align-items: start;
   gap: 12px;
 }
 
 .form-field {
   display: grid;
+  align-content: start;
   gap: 6px;
   margin-bottom: 16px;
 }
