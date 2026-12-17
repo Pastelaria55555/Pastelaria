@@ -1,4 +1,3 @@
-// 1. Validação acessível do formulário
 const formulario = document.querySelector("#form-contacto");
 const mensagemFormulario = document.querySelector("#form-mensagem");
 
@@ -21,7 +20,6 @@ if (formulario && mensagemFormulario) {
   });
 }
 
-// 2. Mostrar e esconder informação adicional
 const botaoInfo = document.querySelector("#toggle-info");
 const infoFormulario = document.querySelector("#info-formulario");
 
@@ -37,7 +35,6 @@ if (botaoInfo && infoFormulario) {
   });
 }
 
-// 3. Alternador de alto contraste
 const botaoContraste = document.querySelector("#toggle-contraste");
 
 if (botaoContraste) {

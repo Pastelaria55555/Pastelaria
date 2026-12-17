@@ -1,4 +1,3 @@
-/* Personalizações de tema do Bootstrap para a Pastelaria Crumbly. */
 :root {
   --bs-primary: #9e3f18;
   --bs-primary-rgb: 158, 63, 24;
@@ -11,7 +10,6 @@
   --bs-border-radius: 0.75rem;
 }
 
-/* O Reboot do Bootstrap torna os títulos mais leves; mantemos a tipografia original. */
 h1,
 h2,
 h3,
@@ -23,12 +21,10 @@ h6 {
   font-weight: 700;
 }
 
-/* Repõe o tamanho próximo do padrão anterior para os títulos de nível 3. */
 h3 {
   font-size: 1.17em;
 }
 
-/* Cores dos botões Bootstrap alinhadas com a identidade da pastelaria. */
 .btn-primary {
   --bs-btn-color: #fff;
   --bs-btn-bg: #9e3f18;
@@ -46,12 +42,10 @@ h3 {
   --bs-btn-hover-border-color: #9e3f18;
 }
 
-/* Evita que a badge herde um tamanho demasiado pequeno do texto eyebrow. */
 .hero-copy .eyebrow .badge {
   font-size: 0.8rem;
 }
 
-/* Alerta informativo com os tons quentes já usados no projeto. */
 .alert-warning {
   --bs-alert-color: #4a2b20;
   --bs-alert-bg: #fff8eb;

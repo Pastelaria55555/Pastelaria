@@ -1,7 +1,5 @@
 # Guia de estilo — Pastelaria Crumbly
 
-> Versão provisória para a E3. A paleta e a tipografia podem ser revistas à medida que o projeto evoluir.
-
 ## Identidade visual
 
 O site usa uma identidade acolhedora, inspirada numa pastelaria de bairro. Os tons de creme e papel claro formam os fundos; castanhos são usados no texto; laranja e dourado destacam a marca e os elementos de interação.
